@@ -3,43 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Julia Cunha | Nutrição Funcional</title>
+    <title>Julia Cunha | Nutrição Funcional de Alto Padrão</title>
     <style>
         :root {
-            --primary: #9e775d;       /* Tom terracota/nude premium alinhado à foto */
-            --primary-dark: #7a5a43;
-            --primary-light: #f5f0eb;
-            --dark: #2c2520;          /* Grafite quente/chocolate escuro para autoridade */
-            --bg-light: #faf8f5;
-            --text-muted: #6e655f;
+            --premium-gold: #c5a880;     /* Dourado fosco elegante */
+            --premium-dark: #1e1b18;     /* Preto profundo aquecido */
+            --premium-nude: #f4efe9;     /* Fundo off-white luxo */
+            --premium-gray: #57524e;     /* Texto secundário sofisticado */
             --white: #ffffff;
+            --border-color: #e6dfd7;
         }
 
         * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
-            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            font-family: 'Cinzel', 'Didot', 'Playfair Display', 'Helvetica Neue', Arial, sans-serif;
+            letter-spacing: 0.5px;
         }
 
         body {
-            background-color: var(--bg-light);
-            color: var(--dark);
+            background-color: var(--premium-nude);
+            color: var(--premium-dark);
             line-height: 1.6;
             overflow-x: hidden;
         }
 
         .container {
-            max-width: 1000px;
+            max-width: 1200px;
             margin: 0 auto;
-            padding: 0 24px;
+            padding: 0 30px;
         }
 
-        /* Nav / CRM */
+        /* Header Premium minimalista */
         header {
-            background-color: var(--white);
-            padding: 15px 0;
-            border-bottom: 1px solid #eae5e0;
+            background-color: var(--premium-nude);
+            padding: 30px 0;
+            border-bottom: 1px solid var(--border-color);
         }
 
         .header-container {
@@ -49,194 +49,251 @@
         }
 
         .logo {
-            font-weight: bold;
-            font-size: 1.1rem;
-            letter-spacing: 1px;
+            font-weight: 300;
+            font-size: 1.3rem;
             text-transform: uppercase;
+            letter-spacing: 4px;
         }
 
         .logo span {
-            color: var(--primary);
-            font-weight: 300;
+            font-weight: 600;
+            color: var(--premium-gold);
         }
 
         .crm-badge {
-            font-size: 0.8rem;
-            color: var(--text-muted);
-            letter-spacing: 0.5px;
+            font-size: 0.75rem;
+            color: var(--premium-gray);
+            letter-spacing: 2px;
+            text-transform: uppercase;
         }
 
-        /* Global Section */
-        section {
-            padding: 70px 0;
-        }
-
+        /* Botão Premium Estático (Alta conversão sem firulas) */
         .btn {
             display: inline-block;
-            background-color: var(--primary);
+            background-color: var(--premium-dark);
             color: var(--white);
-            padding: 16px 36px;
-            border-radius: 4px;
+            padding: 20px 40px;
+            border-radius: 0px; /* Cantos retos trazem aspecto mais institucional e caro */
             text-decoration: none;
-            font-weight: bold;
-            font-size: 1rem;
-            letter-spacing: 0.5px;
-            border: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border: 1px solid var(--premium-dark);
             cursor: pointer;
             text-align: center;
-            box-shadow: 0 4px 12px rgba(158, 119, 93, 0.2);
         }
 
         .btn:hover {
-            background-color: var(--primary-dark);
+            background-color: transparent;
+            color: var(--premium-dark);
         }
 
-        /* DOBRA 1: Hero (Premium, Clean e Direta) */
+        /* DOBRA 1: Hero de Altíssimo Padrão (Foco na Headline primeiro no Mobile) */
         .hero {
-            background-color: var(--white);
-            padding: 80px 0;
+            background-color: var(--premium-nude);
+            padding: 100px 0;
         }
 
         .hero-grid {
             display: grid;
-            grid-template-columns: 1.1fr 0.9fr;
-            gap: 50px;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 60px;
             align-items: center;
         }
 
-        @media (max-width: 768px) {
-            .hero-grid {
-                grid-template-columns: 1fr;
-                text-align: center;
-            }
-            .hero-image-container {
-                order: -1;
-            }
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
         }
 
         .hero-subtitle {
-            font-size: 0.85rem;
+            font-size: 0.8rem;
             font-weight: 600;
             text-transform: uppercase;
-            letter-spacing: 2px;
-            color: var(--primary);
-            margin-bottom: 15px;
+            letter-spacing: 4px;
+            color: var(--premium-gold);
+            margin-bottom: 20px;
             display: block;
         }
 
         h1 {
-            font-size: 2.4rem;
-            line-height: 1.25;
-            margin-bottom: 25px;
-            font-weight: 500;
+            font-size: 3rem;
+            line-height: 1.2;
+            margin-bottom: 30px;
+            font-weight: 300;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h1 span {
+            font-style: italic;
+            font-family: Georgia, serif;
         }
 
         .hero p {
-            font-size: 1.1rem;
-            color: var(--text-muted);
-            margin-bottom: 35px;
+            font-size: 1.15rem;
+            color: var(--premium-gray);
+            margin-bottom: 40px;
+            font-weight: 300;
+            max-width: 550px;
+        }
+
+        .hero-image-container {
+            text-align: center;
+            width: 100%;
         }
 
         .hero-image {
             max-width: 100%;
             height: auto;
-            border-radius: 4px;
-            box-shadow: 0 15px 35px rgba(0,0,0,0.04);
+            border-radius: 0px;
+            border: 1px solid var(--border-color);
+            padding: 12px;
+            background-color: var(--white);
         }
 
-        /* DOBRA 2: Pilares de Atuação (Foco Clínico) */
-        .pillars {
-            background-color: var(--bg-light);
-            border-top: 1px solid #f0eae4;
+        /* Ajuste Mobile Crítico: Garante a foto ABAIXO da headline */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 60px 0;
+            }
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center;
+            }
+            .hero-content {
+                align-items: center;
+            }
+            .hero-image-container {
+                order: 2; /* Move a foto para depois do conteúdo de texto */
+            }
+            h1 {
+                font-size: 2.2rem;
+            }
+        }
+
+        /* Global Section */
+        section {
+            padding: 100px 0;
         }
 
         .section-title {
             text-align: center;
-            font-size: 1.8rem;
-            margin-bottom: 15px;
-            font-weight: 500;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            font-weight: 300;
+            text-transform: uppercase;
+            letter-spacing: 3px;
         }
 
         .section-subtitle {
             text-align: center;
-            color: var(--text-muted);
-            max-width: 600px;
-            margin: 0 auto 45px auto;
-            font-size: 1rem;
+            color: var(--premium-gray);
+            max-width: 650px;
+            margin: 0 auto 60px auto;
+            font-size: 1.05rem;
+            font-weight: 300;
+        }
+
+        /* DOBRA 2: Pilares (Minimalista Clean) */
+        .pillars {
+            background-color: var(--white);
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
         }
 
         .pillars-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 25px;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
         }
 
         .pillar-card {
             background-color: var(--white);
-            padding: 35px 25px;
-            border-radius: 4px;
-            border: 1px solid #eae5e0;
+            padding: 45px 35px;
+            border: 1px solid var(--border-color);
+            text-align: left;
         }
 
         .pillar-card h3 {
-            font-size: 1.2rem;
-            margin-bottom: 12px;
-            color: var(--primary);
-            font-weight: 500;
+            font-size: 1.25rem;
+            margin-bottom: 15px;
+            color: var(--premium-dark);
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .pillar-card h3::after {
+            content: '';
+            display: block;
+            width: 30px;
+            height: 1px;
+            background-color: var(--premium-gold);
+            margin-top: 10px;
         }
 
         .pillar-card p {
-            color: var(--text-muted);
+            color: var(--premium-gray);
             font-size: 0.95rem;
+            font-weight: 300;
         }
 
-        /* DOBRA 3: O Atendimento (Como funciona a consulta) */
+        /* DOBRA 3: O Atendimento Atelier (Experiência Exclusiva) */
         .how-it-works {
-            background-color: var(--white);
+            background-color: var(--premium-nude);
         }
 
         .steps-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 30px;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
             margin-bottom: 40px;
         }
 
         .step-item {
-            position: relative;
+            background: var(--white);
+            padding: 40px;
+            border: 1px solid var(--border-color);
         }
 
         .step-num {
-            font-size: 2rem;
+            font-size: 1.5rem;
             font-weight: 300;
-            color: var(--primary-dark);
-            opacity: 0.4;
-            margin-bottom: 5px;
+            color: var(--premium-gold);
+            margin-bottom: 15px;
+            font-family: Georgia, serif;
+            font-style: italic;
         }
 
         .step-item h4 {
-            font-size: 1.05rem;
-            margin-bottom: 8px;
-            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 12px;
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 1px;
         }
 
         .step-item p {
             font-size: 0.9rem;
-            color: var(--text-muted);
+            color: var(--premium-gray);
+            font-weight: 300;
         }
 
-        /* DOBRA 4: Modalidades (Bauru & Online) */
+        /* DOBRA 4: Modalidades High-End */
         .modalities {
-            background-color: var(--primary-light);
-            color: var(--dark);
-            text-align: center;
+            background-color: var(--white);
+            border-bottom: 1px solid var(--border-color);
         }
 
         .modality-box {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 30px;
-            max-width: 800px;
+            gap: 40px;
+            max-width: 900px;
             margin: 0 auto;
         }
 
@@ -247,218 +304,241 @@
         }
 
         .modality-card {
-            background: var(--white);
-            padding: 30px;
-            border-radius: 4px;
-            border: 1px solid #e3dbd3;
+            background: var(--premium-nude);
+            padding: 45px 35px;
+            border: 1px solid var(--border-color);
+            text-align: center;
         }
 
         .modality-card h3 {
-            font-size: 1.2rem;
-            margin-bottom: 10px;
-            color: var(--dark);
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 2px;
         }
 
-        /* DOBRA 5: FAQ Clínico */
+        .modality-card p {
+            font-size: 0.95rem;
+            color: var(--premium-gray);
+            font-weight: 300;
+        }
+
+        /* DOBRA 5: FAQ Discreto e Elegante */
         .faq {
-            background-color: var(--white);
+            background-color: var(--premium-nude);
         }
 
         .faq-max {
-            max-width: 750px;
+            max-width: 800px;
             margin: 0 auto;
         }
 
         .faq-item {
-            border-bottom: 1px solid #eae5e0;
-            padding: 18px 0;
+            border-bottom: 1px solid var(--border-color);
+            padding: 25px 0;
         }
 
         .faq-question {
-            font-weight: 500;
-            font-size: 1.05rem;
+            font-weight: 400;
+            font-size: 1.1rem;
             cursor: pointer;
             display: flex;
             justify-content: space-between;
             align-items: center;
             user-select: none;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .faq-question span {
+            color: var(--premium-gold);
+            font-weight: 300;
         }
 
         .faq-answer {
-            padding-top: 10px;
-            color: var(--text-muted);
+            padding-top: 15px;
+            color: var(--premium-gray);
             font-size: 0.95rem;
+            font-weight: 300;
             display: none;
         }
 
-        /* DOBRA 6: CTA Final / Sobre */
+        /* DOBRA 6: Convite Final (Luxury CTA) */
         .cta-final {
-            background-color: var(--dark);
+            background-color: var(--premium-dark);
             color: var(--white);
             text-align: center;
-            padding: 85px 0;
+            padding: 120px 0;
         }
 
         .cta-final h2 {
-            font-size: 2rem;
-            margin-bottom: 15px;
-            font-weight: 400;
+            font-size: 2.4rem;
+            margin-bottom: 20px;
+            font-weight: 300;
+            text-transform: uppercase;
+            letter-spacing: 3px;
         }
 
         .cta-final p {
-            color: #bfaea3;
-            max-width: 550px;
-            margin: 0 auto 35px auto;
-            font-size: 1.05rem;
+            color: #a8a29e;
+            max-width: 600px;
+            margin: 0 auto 45px auto;
+            font-size: 1.1rem;
+            font-weight: 300;
         }
 
         .cta-final .btn {
-            background-color: var(--primary);
-            box-shadow: none;
+            background-color: transparent;
+            color: var(--white);
+            border: 1px solid var(--premium-gold);
         }
 
         .cta-final .btn:hover {
-            background-color: #b0876d;
+            background-color: var(--premium-gold);
+            color: var(--premium-dark);
         }
 
         /* Footer */
         footer {
-            background-color: #211b18;
-            color: #857b74;
-            padding: 25px 0;
+            background-color: #12100e;
+            color: #66605c;
+            padding: 35px 0;
             text-align: center;
-            font-size: 0.8rem;
-            border-top: 1px solid #332a25;
+            font-size: 0.75rem;
+            border-top: 1px solid #1f1b19;
+            text-transform: uppercase;
+            letter-spacing: 2px;
         }
     </style>
 </head>
 <body>
 
-    <!-- Header / Identificação Profissional -->
+    <!-- Header / Identificação de Alto Padrão -->
     <header>
         <div class="container header-container">
             <div class="logo">Julia<span>Cunha</span></div>
-            <div class="crm-badge">CRN3: 84063</div>
+            <div class="crm-badge">Nutrição Funcional • CRN3 84063</div>
         </div>
     </header>
 
-    <!-- [DOBRA 1] Hero Premium: Posicionamento Claro -->
+    <!-- [DOBRA 1] Hero Premium: Layout Corrigido Mobile e Design Luxury -->
     <section class="hero">
         <div class="container hero-grid">
-            <div>
-                <span class="hero-subtitle">Nutrição Funcional Integrativa</span>
-                <h1>Ajuste a sua rotina para viver com mais performance e saúde real.</h1>
-                <p>Agende uma consulta individualizada focada em entender as necessidades do seu organismo, tratar a saúde do seu intestino e atingir o emagrecimento sustentável.</p>
-                <a href="https://api.whatsapp.com/send/?phone=5514996434048&text&type=phone_number&app_absent=0&utm_source=ig" target="_blank" class="btn">Agendar Consulta via WhatsApp</a>
+            <div class="hero-content">
+                <span class="hero-subtitle">Consultório Privado</span>
+                <h1>Ciência, alta performance e <span>saúde integrativa</span> sob medida.</h1>
+                <p>Abordagem clínica refinada e focada na individualidade bioquímica do seu organismo. Trate o sistema intestinal, recupere sua energia vital e conquiste o emagrecimento definitivo.</p>
+                <a href="https://api.whatsapp.com/send/?phone=5514996434048&text&type=phone_number&app_absent=0&utm_source=ig" target="_blank" class="btn">Solicitar Agendamento Individual</a>
             </div>
             <div class="hero-image-container">
-                <img src="julia-cunha.webp" alt="Julia Cunha Nutricionista" class="hero-image">
+                <img src="julia-cunha.webp" alt="Dra. Julia Cunha" class="hero-image">
             </div>
         </div>
     </section>
 
-    <!-- [DOBRA 2] Pilares Clínicos de Atendimento -->
+    <!-- [DOBRA 2] Pilares Clínicos (Foco Institucional) -->
     <section class="pillars">
         <div class="container">
             <h2 class="section-title">Direcionamento Clínico</h2>
-            <p class="section-subtitle">O acompanhamento é estruturado com foco em três pilares fundamentais para o seu bem-estar:</p>
+            <p class="section-subtitle">O acompanhamento é desenhado exclusivamente para quem busca excelência e resultados sustentados em evidências científicas.</p>
             <div class="pillars-grid">
                 <div class="pillar-card">
                     <h3>Emagrecimento Real</h3>
-                    <p>Estratégias nutricionais sem terrorismo alimentar, desenhadas para reduzir o percentual de gordura preservando a sua massa magra e respeitando a sua rotina.</p>
+                    <p>Planejamento estratégico sob medida focado na otimização metabólica e redução de gordura, sem restrições severas ou desequilíbrios.</p>
                 </div>
                 <div class="pillar-card">
                     <h3>Saúde Intestinal</h3>
-                    <p>Tratamento focado na integridade da barreira intestinal, melhorando diretamente a absorção de nutrientes, digestão, imunidade e disposição diária.</p>
+                    <p>Recuperação da integridade gastrointestinal como base para o fortalecimento imunológico, regulação hormonal e absorção de nutrientes.</p>
                 </div>
                 <div class="pillar-card">
-                    <h3>Performance</h3>
-                    <p>Otimização metabólica completa para que você tenha máxima energia no trabalho, nos treinos e reduza os episódios de cansaço extremo.</p>
+                    <h3>Performance Integral</h3>
+                    <p>Ajuste fino da alimentação para garantir máxima clareza mental, energia produtiva no trabalho e rendimento nos treinos.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- [DOBRA 3] A Metodologia do Atendimento -->
+    <!-- [DOBRA 3] A Jornada do Paciente (Metodologia) -->
     <section class="how-it-works">
         <div class="container">
-            <h2 class="section-title">Como Funciona o Acompanhamento</h2>
-            <p class="section-subtitle">Um processo minucioso feito para gerar resultados sólidos e definitivos.</p>
+            <h2 class="section-title">A Metodologia da Consulta</h2>
+            <p class="section-subtitle">A excelência clínica em cada etapa do seu processo de transformação.</p>
             
             <div class="steps-grid">
                 <div class="step-item">
-                    <div class="step-num">01</div>
-                    <h4>Análise Comportamental</h4>
-                    <p>Avaliação completa dos seus hábitos atuais, histórico de saúde, rotina de trabalho e preferências.</p>
+                    <div class="step-num">I</div>
+                    <h4>Mapeamento Metabólico</h4>
+                    <p>Investigação profunda de exames laboratoriais, sinais clínicos, rotina de stresse e histórico biológico completo.</p>
                 </div>
                 <div class="step-item">
-                    <div class="step-num">02</div>
-                    <h4>Plano Sob Medida</h4>
-                    <p>Montagem de uma conduta alimentar baseada nas suas reais necessidades biológicas e objetivos de performance.</p>
+                    <div class="step-num">II</div>
+                    <h4>Conduta Customizada</h4>
+                    <p>Desenvolvimento de um plano alimentar fluido, adaptado rigorosamente ao seu estilo de vida e objetivos.</p>
                 </div>
                 <div class="step-item">
-                    <div class="step-num">03</div>
-                    <h4>Suporte e Ajustes</h4>
-                    <p>Direcionamento e ferramentas práticas para manter a consistência e adaptar o plano conforme a sua evolução.</p>
+                    <div class="step-num">III</div>
+                    <h4>Suporte Executivo</h4>
+                    <p>Acompanhamento próximo focado na sustentabilidade da rotina, ajustes rápidos e consolidação de novos hábitos.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- [DOBRA 4] Modalidades de Atendimento (Localização e Online) -->
+    <!-- [DOBRA 4] Formatos de Atendimento High-End -->
     <section class="modalities">
         <div class="container">
-            <h2 class="section-title">Formatos Disponíveis</h2>
-            <p class="section-subtitle">Escolha a opção que melhor se integra ao seu dia a dia.</p>
+            <h2 class="section-title">Atendimento Exclusivo</h2>
+            <p class="section-subtitle">Formatos estruturados com o mesmo rigor técnico e atenção aos detalhes.</p>
             
             <div class="modality-box">
                 <div class="modality-card">
-                    <h3>Presencial em Bauru / SP</h3>
-                    <p>Atendimento exclusivo em consultório estruturado para o seu total conforto e avaliação detalhada.</p>
+                    <h3>Presencial (Bauru / SP)</h3>
+                    <p>Experiência em consultório reservado, focado em total conforto e avaliação antropométrica detalhada.</p>
                 </div>
                 <div class="modality-card">
-                    <h3>Online (Qualquer Lugar)</h3>
-                    <p>A mesma entrega e profundidade clínica da consulta presencial, direto na tela do seu computador ou celular.</p>
+                    <h3>Online (Nacional e Internacional)</h3>
+                    <p>A mesma profundidade diagnóstica e eficácia clínica, adaptada para plataformas seguras de telemedicina.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- [DOBRA 5] Perguntas Frequentes (Foco em Objeções de Agendamento) -->
+    <!-- [DOBRA 5] FAQ Discreto -->
     <section class="faq">
         <div class="container faq-max">
-            <h2 class="section-title">Dúvidas Frequentes</h2>
+            <h2 class="section-title">Esclarecimentos</h2>
             
             <div class="faq-item">
-                <div class="faq-question">Como funciona o agendamento? <span>+</span></div>
-                <div class="faq-answer">Ao clicar nos botões da página, você será direcionada para o WhatsApp de atendimento, onde poderá escolher o melhor dia e horário na agenda disponível.</div>
+                <div class="faq-question">Como procedo para garantir um horário? <span>+</span></div>
+                <div class="faq-answer">Ao acionar o nosso canal privado via WhatsApp, nossa equipe de atendimento fornecerá as datas mais próximas disponíveis na agenda e coordenará seu cadastro.</div>
             </div>
             
             <div class="faq-item">
-                <div class="faq-question">O plano alimentar é entregue na hora? <span>+</span></div>
-                <div class="faq-answer">Para garantir a máxima individualização, o plano passa por uma análise detalhada com base na sua consulta e é disponibilizado em formato prático logo em seguida.</div>
+                <div class="faq-question">Como é elaborado o plano nutricional? <span>+</span></div>
+                <div class="faq-answer">O plano é construído com base na análise individualizada dos seus dados biológicos e preferências. Ele é estruturado detalhadamente para garantir aplicação imediata na sua rotina.</div>
             </div>
 
             <div class="faq-item">
-                <div class="faq-question">Aceita convênio médico? <span>+</span></div>
-                <div class="faq-answer">Os atendimentos são estritamente particulares para permitir o tempo de dedicação necessário que a nutrição funcional exige. Emitimos recibo para que você possa solicitar o reembolso junto ao seu plano.</div>
+                <div class="faq-question">Há emissão de documentação para reembolso? <span>+</span></div>
+                <div class="faq-answer">Sim. Todos os atendimentos geram documentação fiscal completa para que você possa submeter o pedido de reembolso integral ou parcial junto ao seu plano de saúde corporativo ou privado.</div>
             </div>
         </div>
     </section>
 
-    <!-- [DOBRA 6] CTA Final de Conversão Direta -->
+    <!-- [DOBRA 6] Convite de Alto Padrão (CTA Final) -->
     <section id="cta" class="cta-final">
         <div class="container">
-            <h2>Pronto para iniciar a sua transformação?</h2>
-            <p>Clique no botão abaixo para falar com a nossa equipe e validar a disponibilidade de horários para a sua consulta.</p>
-            <a href="https://api.whatsapp.com/send/?phone=5514996434048&text&type=phone_number&app_absent=0&utm_source=ig" target="_blank" class="btn">Verificar Disponibilidade na Agenda</a>
+            <h2>Inicie o Seu Acompanhamento</h2>
+            <p>Vagas limitadas mensalmente para assegurar a profundidade e a dedicação que a sua saúde exige. Agende seu atendimento.</p>
+            <a href="https://api.whatsapp.com/send/?phone=5514996434048&text&type=phone_number&app_absent=0&utm_source=ig" target="_blank" class="btn">Contatar Secretaria Privada</a>
         </div>
     </section>
 
     <!-- Footer -->
     <footer>
         <div class="container">
-            <p>&copy; 2026 Julia Cunha | Nutricionista Pós-graduada em Nutrição Funcional. Todos os direitos reservados.</p>
+            <p>&copy; 2026 Julia Cunha • Nutrição Funcional Integrativa. Todos os direitos reservados.</p>
         </div>
     </footer>
 
